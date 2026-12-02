@@ -1,88 +1,94 @@
-Personal Portfolio Website
+# Personal Portfolio Website
 
-A personal portfolio website built using HTML to present my profile, education, skills, projects, certifications, and contact information in one place.
+A personal portfolio website developed using **HTML5** to showcase my profile, educational background, technical skills, projects, certifications, and contact information.
 
-This project is currently in its HTML development stage. The main focus is on creating a clean, well-organized, and meaningful website structure using HTML. CSS styling and JavaScript functionality will be introduced in the upcoming development stages.
+This project is currently in the **HTML development stage**. The main focus is on building a clean, structured, and meaningful website using HTML. CSS and JavaScript will be introduced in the upcoming development stages.
 
-About the Project
+## About the Project
 
-The Personal Portfolio Website is designed to provide an overview of my academic background, technical knowledge, projects, and professional interests.
+The Personal Portfolio Website is designed to provide an overview of my academic journey, technical knowledge, projects, and professional interests.
 
-It serves as a central place where visitors, recruiters, and potential collaborators can learn more about me and explore my work.
+It serves as a central platform where recruiters, visitors, and potential collaborators can learn more about me and explore my work.
 
-The website is structured into different sections so that information is easy to navigate and understand.
+The website is divided into different sections to make the content organized, accessible, and easy to navigate.
 
-Website Sections
+## Website Sections
 
 The HTML structure includes the following sections:
 
-- Home: Introduces the portfolio owner with a name, professional role, short introduction, and profile image.
-- About: Provides personal and educational information in an organized format.
-- Journey: Presents the academic and professional journey through a timeline layout.
-- Projects: Displays project information, descriptions, technologies used, and relevant project links.
-- Skills: Organizes technical skills into different groups.
-- Certifications: Provides information about completed certifications.
-- Contact: Includes contact information, social links, and a contact form structure.
-- Footer: Contains additional portfolio information and useful links.
+- **Home:** Introduces the portfolio owner with a name, professional role, short introduction, and profile image.
+- **About:** Provides personal and educational information in an organized format.
+- **Journey:** Presents academic and professional experiences through a timeline layout.
+- **Projects:** Showcases projects with descriptions, technologies used, and relevant links.
+- **Skills:** Organizes technical skills into different categories.
+- **Certifications:** Displays completed certifications and related information.
+- **Contact:** Contains contact information, social links, and a contact form structure.
+- **Footer:** Provides additional portfolio information and useful links.
 
-Technologies Used
+## Technologies Used
 
-Currently, this project uses:
+### Currently Implemented
 
-- HTML5: Used to create the website structure and organize its content.
+- **HTML5:** Used to create the website structure and organize its content.
 
-Technologies Planned for Upcoming Stages
+### Planned for Upcoming Development
 
-The following technologies will be introduced in future development stages:
+- **CSS3:** Will be introduced to improve the visual appearance, layout, styling, and responsiveness of the website.
+- **JavaScript:** Will be introduced to add interactive features and dynamic functionality.
 
-- CSS3: Will be used to improve the visual appearance, layout, responsiveness, and overall design of the website.
-- JavaScript: Will be used to add interactive features and dynamic functionality.
+> **Note:** Currently, this project contains only HTML. CSS and JavaScript will be introduced in future development stages.
 
-Note: At the current stage, the focus is only on HTML. CSS and JavaScript are planned for upcoming development.
+## Project Structure
 
-Project Structure
-
+```text
 Portfolio/
 │
 ├── index.html
 │
 ├── css/
-│   └── style.css        (Upcoming)
+│   └── style.css
 │
 ├── js/
-│   └── script.js       (Upcoming)
+│   └── script.js
 │
 └── README.md
+```
 
-The project structure represents the planned organization of the website. CSS and JavaScript files will be developed in the upcoming stages.
+The CSS and JavaScript files are part of the planned project structure and will be developed in upcoming stages.
 
-Current Development Status
+## Current Development Status
 
-Completed:
+### Completed
 
-- Created the basic HTML document structure.
+- Created the basic HTML5 document structure.
 - Organized the portfolio into meaningful sections.
-- Added navigation links for different sections.
-- Structured personal, educational, and project information.
-- Added skills and certification sections.
-- Created the contact section and form structure.
+- Added navigation links for different website sections.
+- Structured personal and educational information.
+- Added project details and technology information.
+- Organized technical skills into categories.
+- Created the certifications section.
+- Added contact information and a contact form structure.
 - Organized the footer content.
 
-Upcoming:
+### Upcoming Improvements
 
-- Introduce CSS for styling and responsive layouts.
-- Improve the overall visual design.
+- Introduce CSS for website styling and responsive layouts.
+- Improve the overall visual appearance and user experience.
 - Introduce JavaScript for interactive functionality.
 - Test the website across different screen sizes and devices.
 
-Project Goal
+## Project Goal
 
-The goal of this project is to build a professional personal portfolio website step by step, starting with a well-structured HTML foundation and gradually improving it with CSS and JavaScript.
+The goal of this project is to build a professional personal portfolio website step by step, starting with a well-structured HTML foundation and gradually enhancing it with CSS and JavaScript.
 
-This approach helps maintain a clear development process while building a portfolio that represents my technical skills, learning progress, and projects.
+This development approach helps maintain organized code, understand the fundamentals of frontend development, and build a portfolio that represents my technical knowledge, learning progress, and projects.
+
+## Author
+
+**Avinash**
 
 ---
 
-Current Stage: HTML Development
+**Current Stage:** HTML Development
 
-Future Enhancements: CSS3 and JavaScript
+**Upcoming Technologies:** CSS3 and JavaScript
