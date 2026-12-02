@@ -1,354 +1,768 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Avinash Kumar | Aspiring Data Engineer</title>
-  <meta name="description" content="Portfolio of Avinash Kumar, B.Tech AI &amp; Data Science student and aspiring Data Engineer.">
-  <!-- Font: Syne (closest match to the reference). Needs internet; falls back to system fonts offline. -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Avinash Kumar | Aspiring Data Engineer</title>
+
+    <meta name="description" content="Portfolio of Avinash Kumar, B.Tech AI &amp; Data Science student and aspiring Data Engineer.">
+
+    <!-- Google Font: Syne -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-<!-- ============ HEADER / NAVIGATION ============ -->
-<header class="site-header" id="header">
-  <div class="container header-inner">
-    <a href="#home" class="logo">Avinash</a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
-      <span></span><span></span>
-    </button>
-  </div>
-</header>
+    <!-- Header -->
+    <header class="site-header" id="header">
+        <div class="container header-inner">
 
-<!-- Full-screen menu. To add a page link, copy one <li> -->
-<nav class="menu" id="menu" aria-label="Main menu" aria-hidden="true">
-  <div class="container menu-top">
-    <span class="logo">Avinash</span>
-    <!-- Close (X) button inside the menu -->
-    <button class="menu-close" id="menuClose" aria-label="Close menu">
-      <span></span><span></span>
-    </button>
-  </div>
-  <ul>
-    <li><a href="#home">Home</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#journey">Journey</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#certifications">Certifications</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
+            <a href="#home" class="logo">Avinash</a>
 
-<main>
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open menu"
+                aria-expanded="false"
+                aria-controls="menu"
+            >
+                <span></span>
+                <span></span>
+            </button>
 
-<!-- ============ 1. HERO ============ -->
-<section class="hero" id="home">
-  <div class="container hero-inner">
-    <div class="hero-photo">
-      <img src="assets/images/profile.jpg" alt="Portrait of Avinash Kumar">
-    </div>
-    <div class="hero-text">
-      <h1 class="hero-name">Avinash<br>Kumar</h1>
-      <p class="hero-role">Aspiring Data Professional</p>
-      <p class="hero-tagline">Curious Mind. Technical Foundation. Endless Possibilities.</p>
-      <p class="hero-intro">
-        AI &amp; Data Science undergraduate with a strong foundation in
-        Computer Science, programming, and analytical thinking. Passionate
-        about exploring technology, solving real-world problems, and building
-        practical solutions. Always eager to learn, grow, and turn ideas into impact.
-      </p>
-      <div class="btn-row">
-        <!-- RESUME BUTTONS: replace assets/resume/resume.pdf to update every resume link on the site -->
-        <a class="btn" href="assets/resume/resume.pdf" target="_blank" rel="noopener">View Resume</a>
-        <a class="btn" href="assets/resume/resume.pdf" download="Avinash_Kumar_Resume.pdf">Download Resume</a>
-        <a class="btn" href="#contact">Contact Me</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 2. ABOUT ME ============ -->
-<section class="section" id="about">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <p class="eyebrow">Get to know me</p>
-        <h2>About Me</h2>
-      </div>
-      <p class="section-desc">
-          I'm a B.Tech undergraduate in Artificial Intelligence &amp; Data Science
-          with an interest in technology, data, and problem-solving. I have a good
-          foundation in programming and computer science, along with basic knowledge
-          of Python, PySpark, and Kafka. I enjoy exploring new technologies and
-          applying my skills to practical challenges. I'm eager to learn, contribute,
-          and gain hands-on industry experience.
-      </p>
-    </div>
-
-    <div class="about-grid">
-      <div class="about-photo">
-        <img src="assets/images/profile.jpg" alt="Avinash Kumar" width="1254" height="1254">
-      </div>
-      <div class="about-info">
-        <!-- Info blocks: copy a .info-card to add another -->
-        <div class="info-card reveal"><span class="info-label">Education</span><span class="info-value">B.Tech (Expected 2027)</span></div>
-        <div class="info-card reveal"><span class="info-label">Department</span><span class="info-value">Artificial Intelligence &amp; Data Science (AIDS)</span></div>
-        <div class="info-card reveal"><span class="info-label">Current CGPA</span><span class="info-value">8.25 / 10</span></div>
-        <div class="info-card reveal"><span class="info-label">Professional Status</span><span class="info-value">Fresher | Open to Opportunities</span></div>
-        <div class="info-card reveal"><span class="info-label">Location</span><span class="info-value">Jaipur, Rajasthan, India</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 3. EXPERIENCE & EDUCATION TIMELINE ============ -->
-<section class="section" id="journey">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <p class="eyebrow">Experience &amp; Education</p>
-        <h2>My Journey</h2>
-      </div>
-      <p class="section-desc">My academic path and hands-on experience, from school to my B.Tech and web development internship.</p>
-    </div>
-
-    <!-- Newest first. To add a milestone: copy one .timeline-item. Items alternate left/right automatically. -->
-    <div class="timeline">
-      <div class="timeline-item reveal">
-        <div class="timeline-card">
-          <span class="timeline-date">2024</span>
-          <h3>Web Development Intern</h3>
-          <p class="timeline-org">Internshala</p>
-          <ul class="timeline-list">
-            <li>Developed responsive web interfaces using HTML, CSS and JavaScript, focusing on usability and cross-browser compatibility.</li>
-            <li>Implemented interactive components and client-side functionality using DOM manipulation.</li>
-            <li>Applied form validation, responsive design, debugging and testing techniques.</li>
-            <li>Tested and refined web pages to improve responsiveness and user experience.</li>
-          </ul>
-          <p class="timeline-tags">HTML · CSS · JavaScript · DOM · Form Validation · Responsive Design</p>
         </div>
-        
-      </div>
-      <div class="timeline-item reveal">
-        <div class="timeline-card">
-          <span class="timeline-date">2023 – Expected 2027</span>
-          <h3>B.Tech in Artificial Intelligence &amp; Data Science</h3>
-          <p class="timeline-org">Jaipur Engineering College &amp; Research Centre, Jaipur, Rajasthan</p>
-          <p class="timeline-result">CGPA: 8.25 / 10</p>
-        </div>
-      </div>
-      <div class="timeline-item reveal">
-        <div class="timeline-card">
-          <span class="timeline-date">2021 – 2022</span>
-          <h3>Senior Secondary (Class XII)</h3>
-          <p class="timeline-org">Shiv Jyoti Convent School, Kota, Rajasthan</p>
-          <p class="timeline-result">91.8%</p>
-        </div>
-      </div>
-      <div class="timeline-item reveal">
-        <div class="timeline-card">
-          <span class="timeline-date">2019 – 2020</span>
-          <h3>Secondary (Class X)</h3>
-          <p class="timeline-org">Shiv Jyoti Convent School, Kota, Rajasthan</p>
-          <p class="timeline-result">85.6%</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+    </header>
 
-<!-- ============ 4. PROJECTS ============ -->
-<section class="section" id="projects">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <p class="eyebrow">Selected work</p>
-        <h2>Projects</h2>
-      </div>
-      <p class="section-desc">Two projects covering data analysis and web development.</p>
-    </div>
 
-    <!-- To add a project: copy one .project-card and change the text and number -->
-    <div class="projects-grid">
-      <article class="project-card reveal">
-        <h3>Student Performance Analysis</h3>
-        <p>Analysis of student performance data to find the patterns that affect academic outcomes, presented through interactive dashboards.</p>
+    <!-- Navigation Menu -->
+    <nav class="menu" id="menu" aria-label="Main menu" aria-hidden="true">
+
+        <div class="container menu-top">
+
+            <span class="logo">Avinash</span>
+
+            <button class="menu-close" id="menuClose" aria-label="Close menu">
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
         <ul>
-          <li>Analyzed and transformed student performance datasets using Python and SQL.</li>
-          <li>Built interactive Power BI dashboards to visualize performance trends and key metrics.</li>
-          <li>Generated data-driven recommendations to support academic improvement and decision-making.</li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#journey">Journey</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
-        <p class="tech">Python · SQL · Power BI</p>
-        <span class="card-number">01</span>
-      </article>
 
-      <article class="project-card reveal">
-        <h3>Academic Resource &amp; CGPA Portal</h3>
-        <p>A responsive student-focused web platform for organizing study resources and improving accessibility across devices.</p>
-        <ul>
-          <li>Interactive CGPA calculator for semester-wise and overall CGPA, with search and filtering.</li>
-          <li>Dynamic content and structured resource categories for easy browsing.</li>
-          <li>Responsive layout that works across devices.</li>
-        </ul>
-        <p class="tech">HTML5 · CSS3 · JavaScript</p>
-        <div class="card-links">
-          <a class="link-ring" href="https://github.com/Avinash-M101/Academic-Resource-CGPA-Portal" target="_blank" rel="noopener">GitHub Repository</a>
+    </nav>
 
-          <!-- Live demo link -->
-           <a class="link-ring"
-            href="https://rtu-academichub.vercel.app/"
-            target="_blank"
-            rel="noopener">
-            Live Demo
-          </a>
+
+    <main>
+
+        <!-- 1. Hero Section -->
+        <section class="hero" id="home">
+
+            <div class="container hero-inner">
+
+                <div class="hero-photo">
+                    <img src="assets/images/profile.jpg" alt="Portrait of Avinash Kumar">
+                </div>
+
+                <div class="hero-text">
+
+                    <h1 class="hero-name">Avinash<br>Kumar</h1>
+
+                    <p class="hero-role">Aspiring Data Professional</p>
+
+                    <p class="hero-tagline">
+                        Curious Mind. Technical Foundation. Endless Possibilities.
+                    </p>
+
+                    <p class="hero-intro">
+                        AI &amp; Data Science undergraduate with a strong foundation in
+                        Computer Science, programming, and analytical thinking. Passionate
+                        about exploring technology, solving real-world problems, and building
+                        practical solutions. Always eager to learn, grow, and turn ideas into impact.
+                    </p>
+
+                    <div class="btn-row">
+
+                        <!-- Resume Links -->
+                        <a class="btn" href="assets/resume/resume.pdf" target="_blank" rel="noopener">
+                            View Resume
+                        </a>
+
+                        <a class="btn" href="assets/resume/resume.pdf" download="Avinash_Kumar_Resume.pdf">
+                            Download Resume
+                        </a>
+
+                        <a class="btn" href="#contact">
+                            Contact Me
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 2. About Me Section -->
+        <section class="section" id="about">
+
+            <div class="container">
+
+                <div class="section-head">
+
+                    <div>
+                        <p class="eyebrow">Get to know me</p>
+                        <h2>About Me</h2>
+                    </div>
+
+                    <p class="section-desc">
+                        I'm a B.Tech undergraduate in Artificial Intelligence &amp; Data Science
+                        with an interest in technology, data, and problem-solving. I have a good
+                        foundation in programming and computer science, along with basic knowledge
+                        of Python, PySpark, and Kafka. I enjoy exploring new technologies and
+                        applying my skills to practical challenges. I'm eager to learn, contribute,
+                        and gain hands-on industry experience.
+                    </p>
+
+                </div>
+
+
+                <div class="about-grid">
+
+                    <div class="about-photo">
+                        <img src="assets/images/profile.jpg" alt="Avinash Kumar" width="1254" height="1254">
+                    </div>
+
+                    <div class="about-info">
+
+                        <div class="info-card reveal">
+                            <span class="info-label">Education</span>
+                            <span class="info-value">B.Tech (Expected 2027)</span>
+                        </div>
+
+                        <div class="info-card reveal">
+                            <span class="info-label">Department</span>
+                            <span class="info-value">Artificial Intelligence &amp; Data Science (AIDS)</span>
+                        </div>
+
+                        <div class="info-card reveal">
+                            <span class="info-label">Current CGPA</span>
+                            <span class="info-value">8.25 / 10</span>
+                        </div>
+
+                        <div class="info-card reveal">
+                            <span class="info-label">Professional Status</span>
+                            <span class="info-value">Fresher | Open to Opportunities</span>
+                        </div>
+
+                        <div class="info-card reveal">
+                            <span class="info-label">Location</span>
+                            <span class="info-value">Jaipur, Rajasthan, India</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 3. Experience and Education Section -->
+        <section class="section" id="journey">
+
+            <div class="container">
+
+                <div class="section-head">
+
+                    <div>
+                        <p class="eyebrow">Experience &amp; Education</p>
+                        <h2>My Journey</h2>
+                    </div>
+
+                    <p class="section-desc">
+                        My academic path and hands-on experience, from school to my B.Tech and web development internship.
+                    </p>
+
+                </div>
+
+
+                <div class="timeline">
+
+                    <!-- Internship -->
+                    <div class="timeline-item reveal">
+
+                        <div class="timeline-card">
+
+                            <span class="timeline-date">2024</span>
+
+                            <h3>Web Development Intern</h3>
+
+                            <p class="timeline-org">Internshala</p>
+
+                            <ul class="timeline-list">
+                                <li>Developed responsive web interfaces using HTML, CSS and JavaScript, focusing on usability and cross-browser compatibility.</li>
+                                <li>Implemented interactive components and client-side functionality using DOM manipulation.</li>
+                                <li>Applied form validation, responsive design, debugging and testing techniques.</li>
+                                <li>Tested and refined web pages to improve responsiveness and user experience.</li>
+                            </ul>
+
+                            <p class="timeline-tags">
+                                HTML · CSS · JavaScript · DOM · Form Validation · Responsive Design
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- B.Tech Education -->
+                    <div class="timeline-item reveal">
+
+                        <div class="timeline-card">
+
+                            <span class="timeline-date">2023 – Expected 2027</span>
+
+                            <h3>B.Tech in Artificial Intelligence &amp; Data Science</h3>
+
+                            <p class="timeline-org">
+                                Jaipur Engineering College &amp; Research Centre, Jaipur, Rajasthan
+                            </p>
+
+                            <p class="timeline-result">CGPA: 8.25 / 10</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Class XII -->
+                    <div class="timeline-item reveal">
+
+                        <div class="timeline-card">
+
+                            <span class="timeline-date">2021 – 2022</span>
+
+                            <h3>Senior Secondary (Class XII)</h3>
+
+                            <p class="timeline-org">
+                                Shiv Jyoti Convent School, Kota, Rajasthan
+                            </p>
+
+                            <p class="timeline-result">91.8%</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Class X -->
+                    <div class="timeline-item reveal">
+
+                        <div class="timeline-card">
+
+                            <span class="timeline-date">2019 – 2020</span>
+
+                            <h3>Secondary (Class X)</h3>
+
+                            <p class="timeline-org">
+                                Shiv Jyoti Convent School, Kota, Rajasthan
+                            </p>
+
+                            <p class="timeline-result">85.6%</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 4. Projects Section -->
+        <section class="section" id="projects">
+
+            <div class="container">
+
+                <div class="section-head">
+
+                    <div>
+                        <p class="eyebrow">Selected work</p>
+                        <h2>Projects</h2>
+                    </div>
+
+                    <p class="section-desc">
+                        Two projects covering data analysis and web development.
+                    </p>
+
+                </div>
+
+
+                <div class="projects-grid">
+
+                    <!-- Project 1 -->
+                    <article class="project-card reveal">
+
+                        <h3>Student Performance Analysis</h3>
+
+                        <p>
+                            Analysis of student performance data to find the patterns that affect academic outcomes, presented through interactive dashboards.
+                        </p>
+
+                        <ul>
+                            <li>Analyzed and transformed student performance datasets using Python and SQL.</li>
+                            <li>Built interactive Power BI dashboards to visualize performance trends and key metrics.</li>
+                            <li>Generated data-driven recommendations to support academic improvement and decision-making.</li>
+                        </ul>
+
+                        <p class="tech">Python · SQL · Power BI</p>
+
+                        <span class="card-number">01</span>
+
+                    </article>
+
+
+                    <!-- Project 2 -->
+                    <article class="project-card reveal">
+
+                        <h3>Academic Resource &amp; CGPA Portal</h3>
+
+                        <p>
+                            A responsive student-focused web platform for organizing study resources and improving accessibility across devices.
+                        </p>
+
+                        <ul>
+                            <li>Interactive CGPA calculator for semester-wise and overall CGPA, with search and filtering.</li>
+                            <li>Dynamic content and structured resource categories for easy browsing.</li>
+                            <li>Responsive layout that works across devices.</li>
+                        </ul>
+
+                        <p class="tech">HTML5 · CSS3 · JavaScript</p>
+
+                        <div class="card-links">
+
+                            <a
+                                class="link-ring"
+                                href="https://github.com/Avinash-M101/Academic-Resource-CGPA-Portal"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                GitHub Repository
+                            </a>
+
+                            <a
+                                class="link-ring"
+                                href="https://rtu-academichub.vercel.app/"
+                                target="_blank"
+                                rel="noopener"
+                            >
+                                Live Demo
+                            </a>
+
+                        </div>
+
+                        <span class="card-number">02</span>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 5. Technical Skills Section -->
+        <section class="section" id="skills">
+
+            <div class="container">
+
+                <div class="section-head">
+
+                    <div>
+                        <p class="eyebrow">Technology stack</p>
+                        <h2>Technical Skills</h2>
+                    </div>
+
+                    <p class="section-desc">
+                        Tools and technologies from my coursework, projects and internship.
+                    </p>
+
+                </div>
+
+
+                <div class="skills-grid">
+
+                    <div class="skill-group reveal">
+                        <h3>Programming</h3>
+                        <ul>
+                            <li>Python</li>
+                            <li>C</li>
+                            <li>C++</li>
+                            <li>JavaScript</li>
+                            <li>SQL</li>
+                        </ul>
+                    </div>
+
+
+                    <div class="skill-group reveal">
+                        <h3>Frontend Development</h3>
+                        <ul>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </div>
+
+
+                    <div class="skill-group reveal">
+                        <h3>Data Engineering</h3>
+                        <ul>
+                            <li>PySpark</li>
+                            <li>Apache Kafka</li>
+                            <li>Medallion Architecture</li>
+                            <li>ETL Concepts</li>
+                            <li>SQL</li>
+                            <li>Data Modeling</li>
+                            <li>AWS Fundamentals</li>
+                            <li>Cloud Computing Fundamentals</li>
+                        </ul>
+                    </div>
+
+
+                    <div class="skill-group reveal">
+                        <h3>Cloud &amp; Big Data</h3>
+                        <ul>
+                            <li>Cloud Computing Fundamentals</li>
+                            <li>AWS Fundamentals</li>
+                            <li>PySpark</li>
+                        </ul>
+                    </div>
+
+
+                    <div class="skill-group reveal">
+                        <h3>Database</h3>
+                        <ul>
+                            <li>SQL</li>
+                            <li>Joins</li>
+                            <li>Subqueries</li>
+                            <li>CTEs</li>
+                            <li>Window Functions</li>
+                            <li>RDBMS Concepts</li>
+                            <li>DBMS</li>
+                            <li>Data Modeling</li>
+                        </ul>
+                    </div>
+
+
+                    <div class="skill-group reveal">
+                        <h3>Concepts</h3>
+                        <ul>
+                            <li>Machine Learning</li>
+                            <li>NLP</li>
+                            <li>Data Structures &amp; Algorithms</li>
+                            <li>Object-Oriented Programming</li>
+                        </ul>
+                    </div>
+
+
+                    <div class="skill-group reveal">
+                        <h3>Tools</h3>
+                        <ul>
+                            <li>Git</li>
+                            <li>GitHub</li>
+                            <li>VS Code</li>
+                            <li>Jupyter Notebook</li>
+                            <li>Power BI</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 6. Certifications Section -->
+        <section class="section" id="certifications">
+
+            <div class="container">
+
+                <div class="section-head">
+
+                    <div>
+                        <p class="eyebrow">Certifications &amp; Achievements</p>
+                        <h2>Certifications</h2>
+                    </div>
+
+                    <p class="section-desc">
+                        Certificates and achievements earned so far.
+                    </p>
+
+                </div>
+
+
+                <ul class="cert-list">
+
+                    <li class="cert-item reveal">
+                        <span class="cert-name">HackerRank SQL Certification</span>
+                        <span class="badge">Verified</span>
+                    </li>
+
+                    <li class="cert-item reveal">
+                        <span class="cert-name">Copado Certificate for Achieving Copado Salesforce DevOps Certification</span>
+                        <span class="badge">Verified</span>
+                    </li>
+
+                    <li class="cert-item reveal">
+                        <span class="cert-name">Smart India Hackathon (SIH) Participation Certificate</span>
+                        <span class="badge">Verified</span>
+                    </li>
+
+                    <li class="cert-item reveal">
+                        <span class="cert-name">Internshala Frontend Development</span>
+                        <span class="badge">Verified</span>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- 7. Contact Section -->
+        <section class="section" id="contact">
+
+            <div class="container">
+
+                <div class="section-head">
+
+                    <div>
+                        <p class="eyebrow">Let's talk</p>
+                        <h2>Contact Me</h2>
+                    </div>
+
+                    <p class="section-desc">
+                        Open to data engineering internships and entry-level opportunities. Send a message and it will open in your email app.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-grid">
+
+                    <div class="contact-links">
+
+                        <div class="contact-icons">
+
+                            <!-- LinkedIn -->
+                            <a
+                                class="icon-btn icon-lg"
+                                href="https://www.linkedin.com/in/avinash-kumar-b0736241b"
+                                target="_blank"
+                                rel="noopener"
+                                aria-label="LinkedIn"
+                                title="LinkedIn"
+                            >
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.75 9.75h3.8v1.6h.06c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.63 4.75 6.05V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.69V21h-4z"/>
+                                </svg>
+                            </a>
+
+
+                            <!-- GitHub -->
+                            <a
+                                class="icon-btn icon-lg"
+                                href="https://github.com/Avinash-M101"
+                                target="_blank"
+                                rel="noopener"
+                                aria-label="GitHub"
+                                title="GitHub"
+                            >
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/>
+                                </svg>
+                            </a>
+
+
+                            <!-- Email -->
+                            <a
+                                class="icon-btn icon-lg"
+                                href="mailto:avinash06055@gmail.com"
+                                aria-label="Email"
+                                title="Email"
+                            >
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.6 2L12 12.6 19.4 7zM4 8.9V17h16V8.9l-8 5.8z"/>
+                                </svg>
+                            </a>
+
+                        </div>
+
+
+                        <div class="btn-row">
+
+                            <a class="btn" href="assets/resume/resume.pdf" target="_blank" rel="noopener">
+                                View Resume
+                            </a>
+
+                            <a class="btn" href="assets/resume/resume.pdf" download="Avinash_Kumar_Resume.pdf">
+                                Download Resume
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Contact Form -->
+                    <form class="contact-form" id="contactForm" novalidate>
+
+                        <div class="field">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" autocomplete="name">
+                            <small class="error"></small>
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" autocomplete="email">
+                            <small class="error"></small>
+                        </div>
+
+                        <div class="field">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject">
+                            <small class="error"></small>
+                        </div>
+
+                        <div class="field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5"></textarea>
+                            <small class="error"></small>
+                        </div>
+
+                        <button type="submit" class="btn btn-solid">
+                            Send Message
+                        </button>
+
+                        <p class="form-status" id="formStatus" role="status"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- 8. Footer -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-top">
+
+                <div class="footer-about">
+                    <h3>Avinash Kumar</h3>
+                    <p>AI &amp; Data Science Student | JCRC Foundation, Jaipur</p>
+                </div>
+
+
+                <!-- Social Links -->
+                <div class="footer-social">
+
+                    <a
+                        class="icon-btn"
+                        href="https://www.linkedin.com/in/avinash-kumar-b0736241b"
+                        target="_blank"
+                        rel="noopener"
+                        aria-label="LinkedIn"
+                    >
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.75 9.75h3.8v1.6h.06c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.63 4.75 6.05V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.69V21h-4z"/>
+                        </svg>
+                    </a>
+
+
+                    <a
+                        class="icon-btn"
+                        href="https://github.com/Avinash-M101"
+                        target="_blank"
+                        rel="noopener"
+                        aria-label="GitHub"
+                    >
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/>
+                        </svg>
+                    </a>
+
+
+                    <a
+                        class="icon-btn"
+                        href="mailto:avinash06055@gmail.com"
+                        aria-label="Email"
+                    >
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.6 2L12 12.6 19.4 7zM4 8.9V17h16V8.9l-8 5.8z"/>
+                        </svg>
+                    </a>
+
+                </div>
+
+
+                <!-- Resume Links -->
+                <div class="footer-resume">
+
+                    <a class="btn" href="assets/resume/resume.pdf" target="_blank" rel="noopener">
+                        View Resume
+                    </a>
+
+                    <a class="btn" href="assets/resume/resume.pdf" download="Avinash_Kumar_Resume.pdf">
+                        Download Resume
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <p class="copyright">
+                Copyright ©️ 2026 Avinash Kumar. All Rights Reserved.
+            </p>
 
         </div>
-        <span class="card-number">02</span>
-      </article>
-    </div>
-  </div>
-</section>
 
-<!-- ============ 5. TECHNICAL SKILLS ============ -->
-<section class="section" id="skills">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <p class="eyebrow">Technology stack</p>
-        <h2>Technical Skills</h2>
-      </div>
-      <p class="section-desc">Tools and technologies from my coursework, projects and internship.</p>
-    </div>
+    </footer>
 
-    <!-- To add a skill: add a <li> inside a category. To add a category: copy a .skill-group -->
-    <div class="skills-grid">
-      <div class="skill-group reveal">
-        <h3>Programming</h3>
-        <ul><li>Python</li><li>C</li><li>C++</li><li>JavaScript</li><li>SQL</li></ul>
-      </div>
-      <div class="skill-group reveal">
-        <h3>Frontend Development</h3>
-        <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-      </div>
-      <div class="skill-group reveal">
-        <h3>Data Engineering</h3>
-        <ul><li>PySpark</li><li>Apache Kafka</li><li>Medallion Architecture</li><li>ETL Concepts</li><li>SQL</li><li>Data Modeling</li><li>AWS Fundamentals</li><li>Cloud Computing Fundamentals</li></ul>
-      </div>
-      <div class="skill-group reveal">
-        <h3>Cloud &amp; Big Data</h3>
-        <ul><li>Cloud Computing Fundamentals</li><li>AWS Fundamentals</li><li>PySpark</li></ul>
-      </div>
-      <div class="skill-group reveal">
-        <h3>Database</h3>
-        <ul><li>SQL</li><li>Joins</li><li>Subqueries</li><li>CTEs</li><li>Window Functions</li><li>RDBMS Concepts</li><li>DBMS</li><li>Data Modeling</li></ul>
-      </div>
-      <div class="skill-group reveal">
-        <h3>Concepts</h3>
-        <ul><li>Machine Learning</li><li>NLP</li><li>Data Structures &amp; Algorithms</li><li>Object-Oriented Programming</li></ul>
-      </div>
-      <div class="skill-group reveal">
-        <h3>Tools</h3>
-        <ul><li>Git</li><li>GitHub</li><li>VS Code</li><li>Jupyter Notebook</li><li>Power BI</li></ul>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- ============ 6. CERTIFICATIONS (display only, not clickable) ============ -->
-<section class="section" id="certifications">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <p class="eyebrow">Certifications &amp; Achievements</p>
-        <h2>Certifications</h2>
-      </div>
-      <p class="section-desc">Certificates and achievements earned so far.</p>
-    </div>
+    <!-- Main JavaScript File -->
+    <script src="js/script.js"></script>
 
-    <!-- To add a certificate: copy one <li> -->
-    <ul class="cert-list">
-      <li class="cert-item reveal"><span class="cert-name">HackerRank SQL Certification</span><span class="badge">Verified</span></li>
-      <li class="cert-item reveal"><span class="cert-name">Copado Certificate for Achieving Copado Salesforce DevOps Certification</span><span class="badge">Verified</span></li>
-      <li class="cert-item reveal"><span class="cert-name">Smart India Hackathon (SIH) Participation Certificate</span><span class="badge">Verified</span></li>
-      <li class="cert-item reveal"><span class="cert-name">Internshala Frontend Development</span><span class="badge">Verified</span></li>
-    </ul>
-  </div>
-</section>
-
-<!-- ============ 7. CONTACT ============ -->
-<section class="section" id="contact">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <p class="eyebrow">Let's talk</p>
-        <h2>Contact Me</h2>
-      </div>
-      <p class="section-desc">Open to data engineering internships and entry-level opportunities. Send a message and it will open in your email app.</p>
-    </div>
-
-    <div class="contact-grid">
-      <div class="contact-links">
-        <!-- Contact icons: change the href to update a link -->
-        <div class="contact-icons">
-          <a class="icon-btn icon-lg" href="https://www.linkedin.com/in/avinash-kumar-b0736241b" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.75 9.75h3.8v1.6h.06c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.63 4.75 6.05V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.69V21h-4z"/></svg></a>
-          <a class="icon-btn icon-lg" href="https://github.com/Avinash-M101" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
-          <a class="icon-btn icon-lg" href="mailto:avinash06055@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.6 2L12 12.6 19.4 7zM4 8.9V17h16V8.9l-8 5.8z"/></svg></a>
-        </div>
-        <div class="btn-row">
-          <a class="btn" href="assets/resume/resume.pdf" target="_blank" rel="noopener">View Resume</a>
-          <a class="btn" href="assets/resume/resume.pdf" download="Avinash_Kumar_Resume.pdf">Download Resume</a>
-        </div>
-      </div>
-
-      <!-- Frontend-only form: script.js validates it and opens your email app (mailto) -->
-      <form class="contact-form" id="contactForm" novalidate>
-        <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name"><small class="error"></small></div>
-        <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email"><small class="error"></small></div>
-        <div class="field"><label for="subject">Subject</label><input type="text" id="subject" name="subject"><small class="error"></small></div>
-        <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5"></textarea><small class="error"></small></div>
-        <button type="submit" class="btn btn-solid">Send Message</button>
-        <p class="form-status" id="formStatus" role="status"></p>
-      </form>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<!-- ============ 8. FOOTER ============ -->
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-about">
-        <h3>Avinash Kumar</h3>
-        <p>AI &amp; Data Science Student | JCRC Foundation, Jaipur</p>
-      </div>
-
-      <div class="footer-social">
-        <a class="icon-btn" href="https://www.linkedin.com/in/avinash-kumar-b0736241b" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.75 9.75h3.8v1.6h.06c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.63 4.75 6.05V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.69V21h-4z"/></svg>
-        </a>
-        <a class="icon-btn" href="https://github.com/Avinash-M101" target="_blank" rel="noopener" aria-label="GitHub">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
-        </a>
-        <a class="icon-btn" href="mailto:avinash06055@gmail.com" aria-label="Email">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.6 2L12 12.6 19.4 7zM4 8.9V17h16V8.9l-8 5.8z"/></svg>
-        </a>
-      </div>
-
-      <div class="footer-resume">
-        <a class="btn" href="assets/resume/resume.pdf" target="_blank" rel="noopener">View Resume</a>
-        <a class="btn" href="assets/resume/resume.pdf" download="Avinash_Kumar_Resume.pdf">Download Resume</a>
-      </div>
-    </div>
-    <p class="copyright">Copyright © 2026 Avinash Kumar. All Rights Reserved.</p>
-  </div>
-</footer>
-
-<script src="js/script.js"></script>
 </body>
 </html>
