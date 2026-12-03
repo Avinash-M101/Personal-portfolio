@@ -1,0 +1,408 @@
+/* ==========================================================
+   PORTFOLIO STYLES: Avinash Kumar
+
+   1. Variables
+   2. Base Styles
+   3. Header and Navigation Menu
+   4. Buttons
+   5. Hero Section
+   6. Common Sections
+   7. About Section
+   8. Timeline
+   9. Projects
+   10. Skills
+   11. Certifications
+   12. Contact
+   13. Footer
+   14. Animations
+   15. Responsive Design
+   ========================================================== */
+
+
+/* ---------- 1. VARIABLES ---------- */
+
+:root {
+    --bg: #17181d;
+    --bg-alt: #202127;
+    --text: #ffffff;
+    --muted: #8b8b9c;
+    --line: #34353d;
+    --card: #ffffff;
+    --card-text: #17181d;
+    --card-muted: #6e6e80;
+
+    --font: "Syne", "Segoe UI", Arial, sans-serif;
+    --container: 1200px;
+    --section-space: 120px;
+    --ease: 0.3s ease;
+}
+
+
+/* ---------- 2. BASE STYLES ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: var(--bg);
+    color: var(--muted);
+    font-family: var(--font);
+    font-size: 17px;
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+}
+
+body.no-scroll {
+    overflow: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    width: min(var(--container), 90%);
+    margin: 0 auto;
+}
+
+:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--text);
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+h2 {
+    font-size: clamp(2.1rem, 5vw, 4rem);
+}
+
+h3 {
+    font-size: 1.35rem;
+}
+
+
+/* ---------- 3. HEADER AND NAVIGATION MENU ---------- */
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    padding: 26px 0;
+    transition: background var(--ease), padding var(--ease);
+}
+
+.site-header.scrolled {
+    background: var(--bg-alt);
+    padding: 16px 0;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: -0.5px;
+}
+
+
+/* Menu Toggle Button */
+
+.menu-toggle {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 0;
+    background: #fff;
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+
+    transition: transform var(--ease);
+    position: relative;
+    z-index: 120;
+}
+
+.menu-toggle:hover {
+    transform: scale(1.08);
+}
+
+.menu-toggle span {
+    width: 24px;
+    height: 2px;
+    background: var(--bg);
+    transition: transform var(--ease);
+}
+
+.menu-toggle.open span:first-child {
+    transform: translateY(5px) rotate(45deg);
+}
+
+.menu-toggle.open span:last-child {
+    transform: translateY(-5px) rotate(-45deg);
+}
+
+
+/* Full Screen Menu */
+
+.menu {
+    position: fixed;
+    inset: 0;
+    z-index: 110;
+    background: var(--bg-alt);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(1.04);
+
+    transition: opacity 0.4s ease, transform 0.4s ease, visibility 0.4s;
+}
+
+.menu.open {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+}
+
+
+/* Menu Logo and Close Button */
+
+.menu-top {
+    position: absolute;
+    top: 26px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-close {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 0;
+    background: #fff;
+    cursor: pointer;
+
+    position: relative;
+    transition: transform var(--ease);
+}
+
+.menu-close:hover {
+    transform: rotate(90deg) scale(1.08);
+}
+
+.menu-close span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 24px;
+    height: 2px;
+    background: var(--bg);
+}
+
+.menu-close span:first-child {
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.menu-close span:last-child {
+    transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+
+/* Menu Links and Animations */
+
+.menu ul {
+    text-align: center;
+}
+
+.menu li {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.menu.open li {
+    opacity: 1;
+    transform: none;
+}
+
+.menu.open li:nth-child(2) {
+    transition-delay: 0.05s;
+}
+
+.menu.open li:nth-child(3) {
+    transition-delay: 0.1s;
+}
+
+.menu.open li:nth-child(4) {
+    transition-delay: 0.15s;
+}
+
+.menu.open li:nth-child(5) {
+    transition-delay: 0.2s;
+}
+
+.menu.open li:nth-child(6) {
+    transition-delay: 0.25s;
+}
+
+.menu.open li:nth-child(7) {
+    transition-delay: 0.3s;
+}
+
+.menu a {
+    display: inline-block;
+    font-size: clamp(2rem, 6vw, 3.6rem);
+    font-weight: 800;
+    color: #fff;
+    padding: 6px 0;
+    transition: color var(--ease), transform var(--ease);
+}
+
+.menu a:hover {
+    color: var(--muted);
+    transform: translateX(10px);
+}
+
+
+/* ---------- 4. BUTTONS ---------- */
+
+.btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 36px;
+}
+
+/* Common Button Style */
+
+.btn,
+.link-ring {
+    display: inline-block;
+    color: #fff;
+    font-family: var(--font);
+    font-size: 1rem;
+    font-weight: 600;
+
+    padding: 14px 30px;
+    border: 1px solid var(--line);
+    border-radius: 50px;
+    background: transparent;
+
+    cursor: pointer;
+
+    transition: background var(--ease), color var(--ease), border-color var(--ease);
+}
+
+.btn:hover,
+.link-ring:hover {
+    background: #fff;
+    color: var(--bg);
+    border-color: #fff;
+}
+
+.btn-solid {
+    background: #fff;
+    color: var(--bg);
+    border-color: #fff;
+}
+
+.btn-solid:hover {
+    background: transparent;
+    color: #fff;
+}
+
+
+/* ---------- 5. HERO SECTION ---------- */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 140px 0 80px;
+}
+
+.hero-inner {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+.hero-photo {
+    flex: 0 0 340px;
+    width: 340px;
+    height: 340px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #e2e2e2;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-name {
+    font-size: clamp(3rem, 8vw, 6.5rem);
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+.hero-role {
+    margin-top: 22px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.hero-intro {
+    margin-top: 22px;
+    max-width: 560px;
+}
+
+
