@@ -1,3 +1,26 @@
+/* ==========================================================
+   PORTFOLIO STYLES: Avinash Kumar
+
+   1. Variables
+   2. Base Styles
+   3. Header and Navigation Menu
+   4. Buttons
+   5. Hero Section
+   6. Common Sections
+   7. About Section
+   8. Timeline
+   9. Projects
+   10. Skills
+   11. Certifications
+   12. Contact
+   13. Footer
+   14. Animations
+   15. Responsive Design
+   ========================================================== */
+
+
+/* ---------- 1. VARIABLES ---------- */
+
 :root {
     --bg: #17181d;
     --bg-alt: #202127;
@@ -382,4 +405,369 @@ h3 {
     max-width: 560px;
 }
 
+
+/* ---------- 6. COMMON SECTIONS ---------- */
+
+.section {
+    padding: var(--section-space) 0;
+}
+
+.section-head {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+    align-items: end;
+    margin-bottom: 70px;
+}
+
+.eyebrow {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+
+/* ---------- 7. ABOUT SECTION ---------- */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.about-photo {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #e2e2e2;
+}
+
+.about-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.info-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.info-label {
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.info-value {
+    color: #fff;
+    font-weight: 600;
+    text-align: right;
+}
+
+
+/* ---------- 8. TIMELINE ---------- */
+
+.timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Vertical Timeline Line */
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    background: var(--line);
+    transform: translateX(-50%);
+}
+
+.timeline-item {
+    position: relative;
+    width: 50%;
+    padding: 0 50px 50px 0;
+}
+
+.timeline-item:nth-child(even) {
+    margin-left: 50%;
+    padding: 0 0 50px 50px;
+}
+
+/* Timeline Circle Marker */
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    right: -8px;
+
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+
+    background: #fff;
+    border: 4px solid var(--bg);
+}
+
+.timeline-item:nth-child(even)::before {
+    right: auto;
+    left: -8px;
+}
+
+
+/* Timeline Card */
+
+.timeline-card {
+    background: var(--card);
+    padding: 32px;
+}
+
+.timeline-card h3 {
+    color: var(--card-text);
+    font-size: 1.25rem;
+    margin: 8px 0 6px;
+}
+
+.timeline-date {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--card-muted);
+    text-transform: uppercase;
+}
+
+.timeline-card p,
+.timeline-card li {
+    color: var(--card-muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.timeline-result {
+    color: var(--card-text) !important;
+    font-weight: 800;
+    margin-top: 8px;
+}
+
+.timeline-list {
+    margin: 12px 0;
+    padding-left: 18px;
+    list-style: disc;
+}
+
+.timeline-list li {
+    margin-bottom: 6px;
+}
+
+.timeline-tags {
+    font-weight: 600;
+    color: var(--card-text) !important;
+}
+
+
+/* ---------- 9. PROJECTS ---------- */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.project-card {
+    position: relative;
+    background: var(--card);
+    padding: 44px 40px 90px;
+    color: var(--card-muted);
+    transition: transform var(--ease);
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+.project-card h3 {
+    color: var(--card-text);
+    font-size: 1.6rem;
+    margin-bottom: 14px;
+}
+
+.project-card ul {
+    margin: 18px 0;
+    padding-left: 18px;
+    list-style: disc;
+    font-size: 0.95rem;
+}
+
+.project-card li {
+    margin-bottom: 6px;
+}
+
+.tech {
+    color: var(--card-text);
+    font-weight: 700;
+}
+
+.card-links {
+    margin-top: 20px;
+}
+
+.project-card .link-ring {
+    color: var(--card-text);
+    border-color: #cfcfd6;
+}
+
+.project-card .link-ring:hover {
+    background: var(--bg);
+    color: #fff;
+    border-color: var(--bg);
+}
+
+/* Project Number */
+
+.card-number {
+    position: absolute;
+    right: 30px;
+    bottom: 16px;
+
+    font-size: 4.5rem;
+    font-weight: 800;
+
+    color: transparent;
+    -webkit-text-stroke: 1px #c9c9d2;
+    line-height: 1;
+}
+
+
+/* ---------- 10. SKILLS ---------- */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px 40px;
+}
+
+.skill-group h3 {
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+}
+
+.skill-group li {
+    padding: 3px 0;
+}
+
+
+/* ---------- 11. CERTIFICATIONS ---------- */
+
+.cert-list {
+    max-width: 800px;
+}
+
+.cert-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    padding: 26px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.cert-name {
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: #fff;
+    border: 1px solid var(--line);
+    border-radius: 50px;
+    padding: 5px 14px;
+
+    white-space: nowrap;
+}
+
+
+/* ---------- 12. CONTACT ---------- */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 70px;
+}
+
+.contact-link {
+    display: block;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+
+    color: #fff;
+    font-weight: 600;
+    word-break: break-word;
+
+    transition: padding var(--ease);
+}
+
+.contact-link:hover {
+    padding-left: 12px;
+}
+
+.contact-link span {
+    display: block;
+    color: var(--muted);
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+
+/* Contact Form */
+
+.field {
+    margin-bottom: 22px;
+}
+
+.field label {
+    display: block;
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.field input,
+.field textarea {
+    width: 100%;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+
+    color: #fff;
+    font: inherit;
+    padding: 10px 0;
+
+    transition: border-color var(--ease);
+}
 
