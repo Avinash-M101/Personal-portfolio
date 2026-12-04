@@ -1,3 +1,24 @@
+/* ==========================================================
+   PORTFOLIO STYLES: Avinash Kumar
+
+   1. Variables
+   2. Base Styles
+   3. Header and Navigation Menu
+   4. Buttons
+   5. Hero Section
+   6. Common Sections
+   7. About Section
+   8. Timeline
+   9. Projects
+   10. Skills
+   11. Certifications
+   12. Contact
+   13. Footer
+   14. Animations
+   15. Responsive Design
+   ========================================================== */
+
+
 /* ---------- 1. VARIABLES ---------- */
 
 :root {
@@ -750,3 +771,549 @@ h3 {
     transition: border-color var(--ease);
 }
 
+.field input:focus,
+.field textarea:focus {
+    outline: none;
+    border-color: #fff;
+}
+
+.field.invalid input,
+.field.invalid textarea {
+    border-color: #ff6b6b;
+}
+
+.error {
+    display: block;
+    color: #ff6b6b;
+    font-size: 0.85rem;
+    min-height: 1.2em;
+}
+
+.form-status {
+    margin-top: 16px;
+    color: #fff;
+    font-weight: 600;
+}
+
+
+/* Contact Icons */
+
+.contact-icons {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 10px;
+}
+
+.icon-lg {
+    width: 64px;
+    height: 64px;
+}
+
+.icon-lg svg {
+    width: 26px;
+    height: 26px;
+}
+
+.icon-lg:hover {
+    transform: translateY(-4px);
+}
+
+.icon-btn {
+    transition: background var(--ease), transform var(--ease);
+}
+
+
+/* ---------- 13. FOOTER ---------- */
+
+.site-footer {
+    background: var(--bg-alt);
+    padding: 80px 0 30px;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: 1.4fr auto auto;
+    gap: 50px;
+    align-items: start;
+}
+
+.footer-about h3 {
+    margin-bottom: 10px;
+}
+
+.footer-about p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.footer-social {
+    display: flex;
+    gap: 12px;
+}
+
+.icon-btn {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: background var(--ease);
+}
+
+.icon-btn svg {
+    width: 20px;
+    height: 20px;
+    fill: #fff;
+    transition: fill var(--ease);
+}
+
+.icon-btn:hover {
+    background: #fff;
+}
+
+.icon-btn:hover svg {
+    fill: var(--bg);
+}
+
+.footer-resume {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+    text-align: center;
+}
+
+.copyright {
+    margin-top: 60px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+
+/* ---------- 14. ANIMATIONS ---------- */
+
+/* Reveal animation controlled by script.js */
+
+.js .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.js .reveal.visible {
+    opacity: 1;
+    transform: none;
+}
+
+
+/* Hero Animation */
+
+.hero-inner {
+    animation: heroIn 0.9s ease both;
+}
+
+@keyframes heroIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+/* Reduced Motion Settings */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .js .reveal {
+        opacity: 1;
+        transform: none;
+    }
+
+}
+
+
+/* ---------- 15. RESPONSIVE DESIGN ---------- */
+
+
+/* Tablet Screens */
+
+@media (max-width: 992px) {
+
+    :root {
+        --section-space: 90px;
+    }
+
+    .section-head {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .about-photo {
+        max-width: 320px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-resume {
+        flex-direction: row;
+    }
+
+}
+
+
+/* Mobile Screens */
+
+@media (max-width: 768px) {
+
+    body {
+        font-size: 16px;
+    }
+
+    .hero {
+        padding-top: 120px;
+    }
+
+    .hero-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 40px;
+    }
+
+    .hero-photo {
+        flex-basis: auto;
+        width: 220px;
+        height: 220px;
+    }
+
+    .projects-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        padding: 32px 26px 90px;
+    }
+
+    /* Single-sided Timeline */
+
+    .timeline::before {
+        left: 8px;
+    }
+
+    .timeline-item,
+    .timeline-item:nth-child(even) {
+        width: 100%;
+        margin-left: 0;
+        padding: 0 0 36px 40px;
+    }
+
+    .timeline-item::before,
+    .timeline-item:nth-child(even)::before {
+        left: 0;
+        right: auto;
+    }
+
+    .timeline-card {
+        padding: 24px;
+    }
+
+    .cert-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .info-value {
+        text-align: left;
+    }
+
+    .btn-row .btn {
+        flex: 1 1 auto;
+        text-align: center;
+    }
+
+}
+
+/* ==========================================================
+   16. FINAL MOBILE SPACING & FOOTER FIXES
+   Optimized for iPhone 16 and other mobile screens
+   ========================================================== */
+
+
+/* ---------- GLOBAL OVERFLOW FIX ---------- */
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+.container {
+    width: min(1200px, calc(100% - 40px));
+    margin-left: auto;
+    margin-right: auto;
+    min-width: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* ---------- FOOTER FULL WIDTH FIX ---------- */
+
+.site-footer {
+    width: 100%;
+    max-width: none;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+
+    background: var(--bg-alt);
+    padding: 80px 0 30px;
+
+    box-sizing: border-box;
+}
+
+.site-footer .container {
+    width: min(1200px, calc(100% - 40px));
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer-top {
+    width: 100%;
+    min-width: 0;
+}
+
+.footer-about,
+.footer-social,
+.footer-resume {
+    min-width: 0;
+}
+
+.copyright {
+    width: 100%;
+    overflow-wrap: anywhere;
+}
+
+
+/* ---------- MOBILE SPACING FIX ---------- */
+
+@media (max-width: 768px) {
+
+    html,
+    body {
+        width: 100%;
+        overflow-x: clip;
+    }
+
+    .container {
+        width: calc(100% - 40px);
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Header */
+
+    .header-inner {
+        width: 100%;
+    }
+
+    .menu-top {
+        width: calc(100% - 40px);
+    }
+
+    /* Hero */
+
+    .hero-inner {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .hero-content {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .hero-name {
+        overflow-wrap: anywhere;
+    }
+
+    /* Common sections */
+
+    .section,
+    .section-head {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* About */
+
+    .about-grid {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Projects */
+
+    .projects-grid {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .project-card {
+        width: 100%;
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    /* Skills */
+
+    .skills-grid {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Contact */
+
+    .contact-grid {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .contact-grid > * {
+        min-width: 0;
+    }
+
+    .field input,
+    .field textarea {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Footer */
+
+    .site-footer {
+        width: 100%;
+        margin-left: calc(50% - 50vw);
+        margin-right: calc(50% - 50vw);
+
+        padding: 60px 0 25px;
+    }
+
+    .site-footer .container {
+        width: calc(100% - 40px);
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .footer-top {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-social {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .footer-resume {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .footer-resume .btn {
+        flex: 1 1 140px;
+        text-align: center;
+    }
+
+    .copyright {
+        margin-top: 40px;
+        padding-top: 20px;
+        text-align: center;
+        font-size: 0.8rem;
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+    }
+
+}
+
+
+/* ---------- SMALL MOBILE SCREENS ---------- */
+
+@media (max-width: 400px) {
+
+    .container,
+    .site-footer .container {
+        width: calc(100% - 32px);
+    }
+
+    .hero-photo {
+        width: 200px;
+        height: 200px;
+    }
+
+    .footer-resume {
+        flex-direction: column;
+    }
+
+    .footer-resume .btn {
+        width: 100%;
+        flex: none;
+    }
+
+    .icon-lg {
+        width: 54px;
+        height: 54px;
+    }
+
+}
