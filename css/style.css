@@ -1,4 +1,4 @@
-/* ---------- 1. VARIABLES ---------- */
+/*  1. VARIABLES  */
 
 :root {
     --bg: #17181d;
@@ -17,7 +17,7 @@
 }
 
 
-/* ---------- 2. BASE STYLES ---------- */
+/*  2. BASE STYLES  */
 
 * {
     margin: 0;
@@ -84,7 +84,7 @@ h3 {
 }
 
 
-/* ---------- 3. HEADER AND NAVIGATION MENU ---------- */
+/*  3. HEADER AND NAVIGATION MENU  */
 
 .site-header {
     position: fixed;
@@ -286,7 +286,7 @@ h3 {
 }
 
 
-/* ---------- 4. BUTTONS ---------- */
+/*  4. BUTTONS  */
 
 .btn-row {
     display: flex;
@@ -334,7 +334,7 @@ h3 {
 }
 
 
-/* ---------- 5. HERO SECTION ---------- */
+/*  5. HERO SECTION  */
 
 .hero {
     min-height: 100vh;
@@ -385,7 +385,7 @@ h3 {
 }
 
 
-/* ---------- 6. COMMON SECTIONS ---------- */
+/*  6. COMMON SECTIONS  */
 
 .section {
     padding: var(--section-space) 0;
@@ -408,7 +408,7 @@ h3 {
 }
 
 
-/* ---------- 7. ABOUT SECTION ---------- */
+/*  7. ABOUT SECTION */
 
 .about-grid {
     display: grid;
@@ -457,7 +457,7 @@ h3 {
 }
 
 
-/* ---------- 8. TIMELINE ---------- */
+/* 8. TIMELINE  */
 
 .timeline {
     position: relative;
@@ -561,7 +561,7 @@ h3 {
 }
 
 
-/* ---------- 9. PROJECTS ---------- */
+/*  9. PROJECTS  */
 
 .projects-grid {
     display: grid;
@@ -634,7 +634,7 @@ h3 {
 }
 
 
-/* ---------- 10. SKILLS ---------- */
+/*  10. SKILLS  */
 
 .skills-grid {
     display: grid;
@@ -653,7 +653,7 @@ h3 {
 }
 
 
-/* ---------- 11. CERTIFICATIONS ---------- */
+/*  11. CERTIFICATIONS */
 
 .cert-list {
     max-width: 800px;
@@ -690,7 +690,7 @@ h3 {
 }
 
 
-/* ---------- 12. CONTACT ---------- */
+/*  12. CONTACT */
 
 .contact-grid {
     display: grid;
@@ -802,7 +802,7 @@ h3 {
 }
 
 
-/* ---------- 13. FOOTER ---------- */
+/*  13. FOOTER */
 
 .site-footer {
     background: var(--bg-alt);
@@ -876,7 +876,7 @@ h3 {
 }
 
 
-/* ---------- 14. ANIMATIONS ---------- */
+/*  14. ANIMATIONS */
 
 /* Reveal animation controlled by script.js */
 
@@ -934,7 +934,7 @@ h3 {
 }
 
 
-/* ---------- 15. RESPONSIVE DESIGN ---------- */
+/* 15. RESPONSIVE DESIGN */
 
 
 /* Tablet Screens */
@@ -1049,13 +1049,10 @@ h3 {
 
 }
 
-/* ==========================================================
-   16. FINAL MOBILE SPACING & FOOTER FIXES
-   Optimized for iPhone 16 and other mobile screens
-   ========================================================== */
+/* 16. FINAL MOBILE SPACING & FOOTER FIXES Optimized for iPhone 16 and other mobile screens */
 
 
-/* ---------- GLOBAL OVERFLOW FIX ---------- */
+/*  GLOBAL OVERFLOW FIX */
 
 html,
 body {
@@ -1082,7 +1079,7 @@ img {
 }
 
 
-/* ---------- FOOTER FULL WIDTH FIX ---------- */
+/*  FOOTER FULL WIDTH FIX  */
 
 .site-footer {
     width: 100%;
@@ -1119,7 +1116,7 @@ img {
 }
 
 
-/* ---------- MOBILE SPACING FIX ---------- */
+/*  MOBILE SPACING FIX  */
 
 @media (max-width: 768px) {
 
@@ -1267,7 +1264,7 @@ img {
 }
 
 
-/* ---------- SMALL MOBILE SCREENS ---------- */
+/*  SMALL MOBILE SCREENS  */
 
 @media (max-width: 400px) {
 
