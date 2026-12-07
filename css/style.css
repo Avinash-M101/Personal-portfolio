@@ -274,17 +274,18 @@ h3 {
 .intro-content {
     display: flex;
     align-items: center;
-    gap: 70px;
+    gap: clamp(30px, 5vw, 70px);
     width: 100%;
+    min-width: 0;
 }
 
 .portfolio-image {
-    flex: 0 0 340px;
-    width: 340px;
-    height: 340px;
+    flex: 0 0 clamp(200px, 28vw, 340px);
+    width: clamp(200px, 28vw, 340px);
+    aspect-ratio: 1;
+    height: auto;
     border-radius: 50%;
     overflow: hidden;
-    background: #e2e2e2;
 }
 
 .portfolio-image img {
@@ -294,22 +295,27 @@ h3 {
 }
 
 .intro-text {
-    flex: 1;
+    flex: 1 1 0;
     min-width: 0;
 }
 
+
 .name {
-    font-size: clamp(3rem, 8vw, 6.5rem);
+    font-size: clamp(2.5rem, 7vw, 6.5rem);
+    line-height: 1.05;
     text-transform: uppercase;
     letter-spacing: -1px;
+    overflow-wrap: break-word;
+    word-break: normal;
+    max-width: 100%;
 }
 
 .role {
     margin-top: 22px;
     color: #fff;
     font-weight: 700;
-    font-size: 1rem;
-    letter-spacing: 4px;
+    font-size: clamp(0.75rem, 1.5vw, 1rem);
+    letter-spacing: clamp(1px, 0.4vw, 4px);
     text-transform: uppercase;
 }
 
@@ -726,28 +732,51 @@ h3 {
     background: #202127;
     padding: 80px 0 30px;
     width: 100%;
+    min-width: 0;
+    overflow: hidden;
 }
 
 .footer-top {
     display: grid;
-    grid-template-columns: 1.4fr auto auto;
-    gap: 50px;
+    grid-template-columns: minmax(0, 1.4fr) auto auto;
+    gap: 35px;
     align-items: start;
+    width: 100%;
+    min-width: 0;
 }
 
-.footer-about h3 {
-    margin-bottom: 10px;
+.footer-top > * {
+    min-width: 0;
 }
 
-.footer-about p {
-    font-size: 0.95rem;
-    line-height: 1.7;
+.footer-about {
+    min-width: 0;
+    overflow-wrap: anywhere;
 }
 
 .footer-social {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
+    min-width: 0;
+}
+
+.footer-resume {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+    text-align: center;
+    min-width: 0;
+}
+
+.copyright {
+    margin-top: 60px;
+    padding-top: 24px;
+    border-top: 1px solid #34353d;
+    text-align: center;
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
 }
 
 .icon-btn {
@@ -777,25 +806,9 @@ h3 {
     fill: #17181d;
 }
 
-.footer-resume {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    align-items: stretch;
-    text-align: center;
-}
-
-.copyright {
-    margin-top: 60px;
-    padding-top: 24px;
-    border-top: 1px solid #34353d;
-
-    text-align: center;
-    font-size: 0.9rem;
-}
 
 
-/* 13. TABLET RESPONSIVE DESIGN */
+/* 13. TABLET AND SMALL LAPTOP */
 
 @media (max-width: 992px) {
 
@@ -808,32 +821,40 @@ h3 {
         gap: 20px;
     }
 
-    .about-content,
-    .contact-content {
-        grid-template-columns: 1fr;
-        gap: 50px;
+    .intro-content {
+        gap: 35px;
     }
 
-    .about-image {
-        max-width: 320px;
+    .about-content {
+        grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+        gap: 35px;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
     }
 
     .skills-list {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .footer-top {
-        grid-template-columns: 1fr;
-        gap: 30px;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-about {
+        grid-column: 1 / -1;
     }
 
     .footer-resume {
         flex-direction: row;
+        flex-wrap: wrap;
     }
 }
 
 
-/* 14. MOBILE RESPONSIVE DESIGN */
+/* SMALL TABLETS */
 
 @media (max-width: 768px) {
 
@@ -846,48 +867,46 @@ h3 {
     }
 
     .intro {
-        padding-top: 120px;
+        padding: 120px 0 70px;
     }
 
     .intro-content {
         flex-direction: column;
         align-items: flex-start;
-        gap: 40px;
+        gap: 35px;
     }
 
     .portfolio-image {
         flex: none;
         width: 220px;
-        height: 220px;
+        max-width: 100%;
+    }
+
+    .intro-text {
+        width: 100%;
     }
 
     .name {
-        overflow-wrap: anywhere;
+        font-size: clamp(2.5rem, 10vw, 5rem);
     }
 
-    .section,
-    .section-head,
     .about-content,
-    .projects-list,
-    .skills-list,
     .contact-content {
-        width: 100%;
-        min-width: 0;
+        grid-template-columns: 1fr;
+        gap: 35px;
     }
 
-    .projects-list,
-    .skills-list {
+    .about-image {
+        max-width: 280px;
+    }
+
+    .projects-list {
         grid-template-columns: 1fr;
     }
 
-    .project-card {
-        width: 100%;
-        min-width: 0;
-        padding: 32px 26px 90px;
-        overflow-wrap: anywhere;
+    .skills-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
-    /* Timeline */
 
     .timeline::before {
         left: 8px;
@@ -906,111 +925,174 @@ h3 {
         right: auto;
     }
 
-    .timeline-card {
-        padding: 24px;
-    }
-
-    /* About */
-
-    .info-value {
-        text-align: left;
-        overflow-wrap: anywhere;
-    }
-
-    /* Certifications */
-
     .cert-item {
         flex-direction: column;
         align-items: flex-start;
-        gap: 12px;
-    }
-
-    /* Buttons */
-
-    .button-group .btn {
-        flex: 1 1 auto;
-        text-align: center;
-    }
-
-    /* Menu */
-
-    .menu-top {
-        width: calc(100% - 40px);
-    }
-
-    /* Contact */
-
-    .contact-content > * {
-        min-width: 0;
-    }
-
-    .field input,
-    .field textarea {
-        min-width: 0;
-    }
-
-    /* Footer */
-
-    .footer {
-        padding: 60px 0 25px;
     }
 
     .footer-top {
         grid-template-columns: 1fr;
-        gap: 30px;
     }
 
-    .footer-social {
-        flex-wrap: wrap;
+    .footer-about {
+        grid-column: auto;
     }
 
     .footer-resume {
         flex-direction: row;
-        flex-wrap: wrap;
-        gap: 12px;
-        width: 100%;
-    }
-
-    .footer-resume .btn {
-        flex: 1 1 140px;
-        text-align: center;
-    }
-
-    .copyright {
-        margin-top: 40px;
-        padding-top: 20px;
-        font-size: 0.8rem;
-        line-height: 1.7;
-        overflow-wrap: anywhere;
     }
 }
 
 
-/* 15. SMALL MOBILE SCREENS */
+/* MOBILE PHONES */
+
+@media (max-width: 576px) {
+
+    .container {
+        width: calc(100% - 32px);
+    }
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .section-head {
+        margin-bottom: 40px;
+    }
+
+    .portfolio-image {
+        width: 200px;
+    }
+
+    .name {
+        font-size: clamp(2.2rem, 11vw, 3.5rem);
+        letter-spacing: -1px;
+        overflow-wrap: break-word;
+    }
+
+    .role {
+        letter-spacing: 2px;
+    }
+
+    .skills-list {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .project-card {
+        padding: 30px 24px 85px;
+    }
+
+    .timeline-card {
+        padding: 22px;
+    }
+
+    .info-card {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .info-value {
+        text-align: left;
+    }
+
+    .footer {
+        padding: 55px 0 25px;
+    }
+
+    .footer-resume {
+        flex-direction: column;
+    }
+
+    .footer-resume .btn {
+        width: 100%;
+    }
+
+    .copyright {
+        margin-top: 35px;
+        font-size: 0.8rem;
+    }
+}
+
+
+/* EXTRA SMALL PHONES */
 
 @media (max-width: 400px) {
 
     .container,
     .footer .container {
-        width: calc(100% - 32px);
+        width: calc(100% - 28px);
+    }
+
+    .logo {
+        font-size: 1.6rem;
+    }
+
+    .menu-toggle,
+    .menu-close {
+        width: 48px;
+        height: 48px;
     }
 
     .portfolio-image {
-        width: 200px;
-        height: 200px;
+        width: 180px;
     }
 
-    .footer-resume {
-        flex-direction: column;
+    .name {
+        font-size: clamp(2rem, 10.5vw, 2.6rem);
+        letter-spacing: -1px;
+    }
+
+    .project-card {
+        padding: 28px 20px 80px;
+    }
+
+    .footer-social {
+        gap: 8px;
     }
 
     .footer-resume .btn {
         width: 100%;
         flex: none;
     }
+}
 
-    .icon-lg {
-        width: 54px;
-        height: 54px;
+
+/* VERY SMALL PHONES */
+
+@media (max-width: 350px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    .container {
+        width: calc(100% - 24px);
+    }
+
+    .name {
+        font-size: 1.9rem;
+    }
+
+    .portfolio-image {
+        width: 160px;
+    }
+
+    .button-group {
+        gap: 10px;
+    }
+
+    .btn,
+    .link-ring {
+        padding: 12px 20px;
+        font-size: 0.9rem;
+    }
+
+    .project-card {
+        padding: 25px 16px 80px;
+    }
+
+    .timeline-card {
+        padding: 18px;
     }
 }
